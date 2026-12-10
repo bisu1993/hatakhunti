@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>হাতাখুন্তি — ৫০টি সহজ ও মজাদার বাঙালি রান্না</title>
+  <meta name="description" content="ছেলেদের ও ব্যাচেলরদের জন্য ৫০টি খাঁটি বাঙালি রান্নার সহজ ও মজাদার গাইড — টাইমার, প্রো-হ্যাক এবং চটজলদি স্টেপসহ।" />
+
+  <!-- Bold Bengali Display & Crisp Body Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wdth,wght@75..100,600..800&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@500;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="is-entering">
+  <!-- Ambient Pastel Stage Canvas -->
+  <div class="stage-shell" id="stageShell">
+
+    <!-- Minimal Showcase Top Attribution Bar (matches reference frame) -->
+    <header class="showcase-header">
+      <a href="#heroStage" class="brand-badge" aria-label="হাতাখুন্তি">
+        <span class="brand-avatar" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4 20c0-4 3.6-6 8-6s8 2 8 6H4z" />
+          </svg>
+        </span>
+        <span>হাতাখুন্তি</span>
+      </a>
+
+      <div class="showcase-pills" role="navigation" aria-label="দ্রুত ট্যাগ">
+        <button class="meta-pill" data-scroll-catalog>৫০ বাঙালি পদ</button>
+        <button class="meta-pill" data-quick-filter="quick">সহজ রান্না</button>
+        <button class="meta-pill" data-quick-filter="fast15">১৫ মিনিট স্পেশাল</button>
+        <button class="meta-pill" data-random-dish>ভাগ্য পরীক্ষা 🎲</button>
+      </div>
+    </header>
+
+    <!-- MAIN HERO SHOWCASE STAGE -->
+    <main class="hero-stage-wrap" id="heroStage">
+      <section
+        class="hero-card"
+        id="heroCard"
+        aria-roledescription="carousel"
+        aria-label="বাঙালি রান্নার ৫০ পদের শোকেস"
+      >
+        <!-- Layer 0: Base & Curved Radial Wipe Layers -->
+        <div class="bg-layer bg-layer-base" id="bgBase"></div>
+        <div class="bg-layer bg-layer-wipe" id="bgWipe"></div>
+
+        <!-- Subtle Radial Vignette Glow -->
+        <div class="hero-vignette" aria-hidden="true"></div>
+
+        <!-- Layer 4 (Top): Persistent UI Chrome -->
+        <nav class="hero-top-chrome" aria-label="প্রধান মেনু">
+          <div class="hero-logo-group">
+            <button class="chef-mascot-btn" id="mascotBtn" title="র‍্যান্ডম ডিশ দেখাও!" aria-label="শেফ ম্যাসকট — র‍্যান্ডম ডিশ">
+              <!-- Cheerful Bengali Chef-Bro Mascot -->
+              <svg viewBox="0 0 48 48" width="34" height="34" aria-hidden="true">
+                <circle cx="24" cy="24" r="22" fill="#ffffff" />
+                <!-- Chef Toque -->
+                <path d="M14 20c-2-1-3-4-1-6 1.5-2 4-1.5 5-.5 1.5-2.5 5-3 6-3s4.5.5 6 3c1-1 3.5-1.5 5 .5 2 2 1 5-1 6v4H14v-4z" fill="#111827"/>
+                <rect x="15" y="21" width="18" height="3.5" rx="1.5" fill="#f59e0b"/>
+                <!-- Face -->
+                <circle cx="24" cy="31" r="8.5" fill="#fde68a" stroke="#111827" stroke-width="2"/>
+                <!-- Cool Shades -->
+                <rect x="17" y="27.5" width="6" height="4" rx="1.5" fill="#111827"/>
+                <rect x="25" y="27.5" width="6" height="4" rx="1.5" fill="#111827"/>
+                <line x1="23" y1="29" x2="25" y2="29" stroke="#111827" stroke-width="1.5"/>
+                <!-- Mustache & Smile -->
+                <path d="M19 34.5q2.5-1.5 5 0 2.5-1.5 5 0" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <span class="slide-counter" id="slideCounter">০১ / ৫০</span>
+          </div>
+
+          <div class="hero-nav-links" id="heroNavLinks" role="tablist" aria-label="বিভাগ">
+            <!-- Populated via JS -->
+          </div>
+
+          <div class="hero-utility-btns">
+            <button class="icon-btn" id="openSearchBtn" aria-label="খাবার খুঁজুন" title="খোঁজো (Search)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" width="19" height="19">
+                <circle cx="11" cy="11" r="7" />
+                <line x1="16.5" y1="16.5" x2="21" y2="21" />
+              </svg>
+            </button>
+            <button class="icon-btn" id="openSavedBtn" aria-label="সেভ করা মেনু" title="আজকের মেনু (Saved)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" width="19" height="19">
+                <path d="M6 8h12l1 12H5L6 8z" />
+                <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+              </svg>
+              <span class="saved-badge" id="savedBadge">0</span>
+            </button>
+          </div>
+        </nav>
+
+        <!-- Layer 1: Giant White Bengali Display Typography -->
+        <div class="hero-word-stage" aria-hidden="true">
+          <div class="hero-word-clip">
+            <h1 class="hero-word" id="heroWord">কাঠি রোল</h1>
+          </div>
+        </div>
+
+        <!-- Layer 3A: Back Floating Garnish (Depth layer behind food) -->
+        <div class="garnish-layer garnish-back" aria-hidden="true">
+          <img src="assets/garnishes/coriander.svg" alt="" class="garnish-item g-top-left" data-depth="0.45" />
+          <img src="assets/garnishes/tej_pata.svg" alt="" class="garnish-item g-bot-left" data-depth="0.35" />
+        </div>
+
+        <!-- Layer 2: Centerpiece Hero Food Cutout -->
+        <div class="hero-dish-stage" id="heroDishStage">
+          <img
+            src="assets/dishes/dish_01.webp"
+            alt="কলকাতা চিকেন কাঠি রোল"
+            class="hero-dish-img"
+            id="heroDishImg"
+            draggable="false"
+          />
+        </div>
+
+        <!-- Layer 3B: Mid & Blurred Foreground Floating Garnishes -->
+        <div class="garnish-layer garnish-front" aria-hidden="true">
+          <img src="assets/garnishes/chili_green.svg" alt="" class="garnish-item g-top-mid" data-depth="0.7" />
+          <img src="assets/garnishes/onion_ring.svg" alt="" class="garnish-item g-bot-mid" data-depth="0.65" />
+          <img src="assets/garnishes/gondhoraj.svg" alt="" class="garnish-item g-mid-right" data-depth="0.85" />
+          <img src="assets/garnishes/chili_red.svg" alt="" class="garnish-item g-top-right" data-depth="0.75" />
+          <!-- Shallow Depth-of-Field Blurred Foreground Edge Garnish -->
+          <img src="assets/garnishes/coriander.svg" alt="" class="garnish-item g-dof-edge" data-depth="1.15" />
+        </div>
+
+        <!-- Layer 4 (Bottom): Micro Pitch + Black Pill CTA + Circular Arrows -->
+        <div class="hero-bottom-chrome">
+          <div class="hero-pitch-box">
+            <div class="hero-meta-chips">
+              <span class="chip" id="heroTimeChip">⏱️ ১৫ মিনিট</span>
+              <span class="chip" id="heroDiffChip">😎 ইজি-পিজি</span>
+            </div>
+            <p class="hero-pitch" id="heroPitch">
+              দোকানের রোল ভুলে যাও ব্রো! মাত্র ১৫ মিনিটে তাওয়াতে বানিয়ে নাও মুচমুচে পরোটা, ডিম আর জুসি চিকেনের আসল কলকাতা রোল।
+            </p>
+          </div>
+
+          <div class="hero-cta-wrap">
+            <button class="cta-pill" id="cookNowBtn">
+              <span>এখনই রাঁধো 🔥</span>
+            </button>
+            <div class="hero-dish-subtitle" id="heroDishSubtitle">কলকাতা চিকেন কাঠি রোল</div>
+          </div>
+
+          <div class="hero-arrows">
+            <button class="arrow-circle" id="prevBtn" aria-label="আগের পদ">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18">
+                <line x1="19" y1="12" x2="5" y2="12" />
+                <polyline points="12 19 5 12 12 5" />
+              </svg>
+            </button>
+            <button class="arrow-circle" id="nextBtn" aria-label="পরের পদ">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Attribution + Scroll Cue -->
+      <div class="showcase-footer">
+        <div class="footer-credit">
+          <span class="brand-avatar" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 20c0-4 3.6-6 8-6s8 2 8 6H4z" />
+            </svg>
+          </span>
+          <span>হাতাখুন্তি • রান্না এখন গেমের মতো সহজ</span>
+        </div>
+        <button class="scroll-catalog-btn" id="scrollCatalogBtn">
+          সব ৫০টি বাঙালি পদ দেখো ↓
+        </button>
+      </div>
+    </main>
+
+    <!-- FULL 50-ITEM INTERACTIVE CATALOG SECTION -->
+    <section class="catalog-section" id="catalogSection" aria-label="৫০টি বাঙালি পদের সম্পূর্ণ তালিকা">
+      <div class="catalog-container">
+        <div class="catalog-header">
+          <div>
+            <span class="catalog-eyebrow">বাঙালির আসল ৫০ পদ</span>
+            <h2 class="catalog-title">বেছে নাও আজ কী রাঁধবে, বস!</h2>
+            <p class="catalog-sub">
+              কলেজ হোস্টেল, ব্যাচেলর মেস বা ঘরোয়া আড্ডা—সব পদের সহজ স্টেপ, টাইমার আর প্রো-হ্যাক এক ক্লিকে।
+            </p>
+          </div>
+
+          <div class="catalog-search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" width="18" height="18" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <line x1="16.5" y1="16.5" x2="21" y2="21" />
+            </svg>
+            <input
+              type="search"
+              id="catalogSearchInput"
+              placeholder="খাবার খোঁজো... (যেমন: ইলিশ, বিরিয়ানি, dim)"
+              aria-label="৫০টি পদের মধ্যে খুঁজুন"
+            />
+          </div>
+        </div>
+
+        <div class="catalog-filters" id="catalogFilters" role="tablist" aria-label="ফিল্টার">
+          <button class="filter-chip is-active" data-filter="all">সব পদ (৫০)</button>
+          <button class="filter-chip" data-filter="quick">চটজলদি ও স্ট্রিট (১৪)</button>
+          <button class="filter-chip" data-filter="nonveg">মাছ ও মাংস (২৫)</button>
+          <button class="filter-chip" data-filter="comfort">ভাত, ডাল ও মিষ্টি (১১)</button>
+          <button class="filter-chip" data-filter="fast15">⚡ ১৫ মি. বা কম</button>
+          <button class="filter-chip" data-filter="easy">😎 একদম সহজ</button>
+        </div>
+
+        <div class="catalog-count-bar">
+          <span id="catalogShowingCount">দেখানো হচ্ছে ৫০টি পদ</span>
+          <span class="catalog-hint">যেকোনো কার্ডে ক্লিক করে রান্না শুরু করো বা হিরোতে দেখো</span>
+        </div>
+
+        <div class="catalog-grid" id="catalogGrid">
+          <!-- Populated dynamically with all 50 dishes -->
+        </div>
+      </div>
+
+      <footer class="site-end-footer">
+        <p>© ২০২৬ হাতাখুন্তি — ৫০টি বাঙালি পদের মজাদার ও সহজ ডিজিটাল রান্নাঘর</p>
+      </footer>
+    </section>
+  </div>
+
+  <!-- INTERACTIVE COOKING MODE MODAL -->
+  <div class="modal-backdrop" id="recipeModal" hidden>
+    <div class="modal-dialog recipe-dialog" role="dialog" aria-modal="true" aria-labelledby="modalDishTitle">
+      <button class="modal-close" id="closeRecipeModal" aria-label="বন্ধ করো">✕</button>
+
+      <div class="modal-hero-banner" id="modalHeroBanner">
+        <div class="modal-bg-word" id="modalBgWord">কাঠি রোল</div>
+        <img src="" alt="" class="modal-dish-img" id="modalDishImg" />
+        <div class="modal-banner-actions">
+          <button class="banner-action-btn" id="modalLoadHeroBtn" title="হিরো স্টেজে দেখাও">✨ হিরোতে দেখো</button>
+          <button class="banner-action-btn" id="modalSaveBtn" title="আজকের মেনুতে রাখো">🤍 সেভ করো</button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-top-meta">
+          <span class="vibe-badge" id="modalVibeBadge">হোস্টেল লেজেন্ড</span>
+          <span class="meta-tag" id="modalTimeTag">⏱️ ১৫ মিনিট</span>
+          <span class="meta-tag" id="modalDiffTag">😎 ইজি-পিজি</span>
+        </div>
+
+        <h2 class="modal-title" id="modalDishTitle">কলকাতা চিকেন কাঠি রোল</h2>
+        <p class="modal-pitch" id="modalDishPitch"></p>
+
+        <!-- Progress Bar -->
+        <div class="cook-progress-wrap">
+          <div class="cook-progress-label">
+            <span>রান্নার প্রোগ্রেস</span>
+            <span id="cookProgressText">০% সম্পূর্ণ</span>
+          </div>
+          <div class="cook-progress-track">
+            <div class="cook-progress-fill" id="cookProgressFill"></div>
+          </div>
+        </div>
+
+        <div class="modal-columns">
+          <!-- Ingredients Checklist -->
+          <div class="modal-panel">
+            <h3>🛒 কী কী লাগবে</h3>
+            <ul class="ingredient-list" id="modalIngredients"></ul>
+
+            <div class="bro-hack-box">
+              <div class="bro-hack-title">💡 ভাইদের প্রো-হ্যাক</div>
+              <p id="modalBroHack"></p>
+            </div>
+          </div>
+
+          <!-- Step-by-Step Interactive Guide + Timer -->
+          <div class="modal-panel">
+            <h3>🍳 সহজ স্টেপ বাই স্টেপ</h3>
+            <ol class="steps-list" id="modalSteps"></ol>
+          </div>
+        </div>
+
+        <div class="modal-nav-footer">
+          <button class="nav-dish-btn" id="modalPrevDish">← আগের পদ</button>
+          <button class="nav-dish-btn" id="modalNextDish">পরের পদ →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SEARCH OVERLAY MODAL -->
+  <div class="modal-backdrop" id="searchModal" hidden>
+    <div class="modal-dialog search-dialog" role="dialog" aria-modal="true" aria-label="খাবার খুঁজুন">
+      <div class="search-top-row">
+        <input
+          type="search"
+          id="overlaySearchInput"
+          placeholder="বাংলা বা ইংরেজিতে লেখো... (যেমন: ইলিশ, বিরিয়ানি, roll, egg)"
+          autofocus
+        />
+        <button class="modal-close-inline" id="closeSearchModal" aria-label="বন্ধ করো">✕</button>
+      </div>
+      <div class="search-results" id="overlaySearchResults"></div>
+    </div>
+  </div>
+
+  <!-- SAVED COOKLIST MODAL -->
+  <div class="modal-backdrop" id="savedModal" hidden>
+    <div class="modal-dialog saved-dialog" role="dialog" aria-modal="true" aria-labelledby="savedModalTitle">
+      <div class="saved-header">
+        <h3 id="savedModalTitle">🍲 আজকের মেনু (সেভ করা পদ)</h3>
+        <button class="modal-close-inline" id="closeSavedModal" aria-label="বন্ধ করো">✕</button>
+      </div>
+      <div class="saved-list" id="savedListBody"></div>
+    </div>
+  </div>
+
+  <!-- LIVE FLOATING TIMER PILL (persists while reading steps) -->
+  <div class="floating-timer" id="floatingTimer" hidden>
+    <span class="timer-dot"></span>
+    <span class="timer-label" id="floatingTimerLabel">টাইমার</span>
+    <strong class="timer-clock" id="floatingTimerClock">05:00</strong>
+    <button class="timer-stop-btn" id="floatingTimerStop" aria-label="টাইমার বন্ধ করো">✕</button>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
